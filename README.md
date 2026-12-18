@@ -6,7 +6,7 @@ A powerful and customizable wordlist generator for brute-force attacks.
 
 About
 
-WordgenMoji is a Python-based tool designed to create wordlists for brute-force attacks, built with simplicity and efficiency in mind. Developed by Moji, this tool allows users to generate combinations of words, numbers, and special characters through an intuitive GUI powered by tkinter.
+WordgenMoji is a Python-based tool designed ‌to create wordlists for brute-force attacks, built with simplicity and efficiency in mind. Developed by Moji, this tool allows users to generate combinations of words, numbers, and special characters through an intuitive GUI powered by tkinter.
 
 Installation
 
